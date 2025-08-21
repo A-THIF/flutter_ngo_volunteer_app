@@ -1,6 +1,3 @@
-Perfect! Then we can **customize the README** specifically for **Basti Ki Pathshala Foundation** so it looks tailored and professional. Here's an updated version:
-
-```markdown
 # 🌱 Basti Ki Pathshala Foundation Volunteer App
 
 ## 📌 Project Overview
